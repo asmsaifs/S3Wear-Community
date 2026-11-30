@@ -10,8 +10,6 @@
 
 Open-source smartwatch OS for the **Waveshare ESP32-S3-Touch-AMOLED-2.06**. A complete standalone watch: watch faces with always-on display, raise to wake, alarms that wake the watch from deep sleep, timers, stopwatch, world clock, do-not-disturb / sleep / theater modes, battery management and an on-watch Settings app. Every screen also runs in a desktop simulator.
 
-Status: Phases 0–3 (M1 "It's a watch").
-
 **Website, installer and Pro free trial: [s3wear.fiqraat.com](https://s3wear.fiqraat.com)**
 
 This is the **Community edition**: free, open source, and a complete standalone watch. It is published from a private source repository, one commit per release (see [CONTRIBUTING.md](CONTRIBUTING.md)). The paid **S3Wear Pro** edition adds the phone link, the Android companion app, installable apps and games with an app store, and over-the-air updates. The Community edition has no installable apps or games.
